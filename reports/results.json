@@ -1,0 +1,209 @@
+{
+  "sample_start": "1999-01-25",
+  "test_start": "2005-01-03",
+  "sample_end": "2026-10-30",
+  "test_days": 5492,
+  "ofr_spearman": 0.7905345586436131,
+  "forecasts": {
+    "Trailing 21-day": {
+      "qlike": 0.4891587652211032,
+      "rmse_vol": 8.824406527592306,
+      "dm_t": 4.515300150723084,
+      "dm_p": 6.32271489362892e-06
+    },
+    "EWMA": {
+      "qlike": 0.42897103160309413,
+      "rmse_vol": 8.465529466512052,
+      "dm_t": 2.6702804531483975,
+      "dm_p": 0.007578791588486445
+    },
+    "GARCH(1,1)": {
+      "qlike": 0.32935628423013147,
+      "rmse_vol": 7.912863778351707,
+      "dm_t": null,
+      "dm_p": null
+    },
+    "HAR": {
+      "qlike": 0.3473920429426857,
+      "rmse_vol": 8.13399710713724,
+      "dm_t": 1.6306660123682843,
+      "dm_p": 0.1029608118795596
+    },
+    "HAR + stress": {
+      "qlike": 0.4095906937665205,
+      "rmse_vol": 8.1081270122996,
+      "dm_t": 3.1123566264461946,
+      "dm_p": 0.0018560014158211602
+    },
+    "HMM": {
+      "qlike": 0.3611828394849543,
+      "rmse_vol": 8.690464809336142,
+      "dm_t": 1.305829930350072,
+      "dm_p": 0.1916103992595829
+    },
+    "HMM + stress": {
+      "qlike": 0.4742740906320721,
+      "rmse_vol": 9.588775848132908,
+      "dm_t": 2.5878904290055695,
+      "dm_p": 0.009656569214721425
+    }
+  },
+  "adding_stress": {
+    "HAR": {
+      "dm_t": 1.9336135183024603,
+      "dm_p": 0.05316066392294979
+    },
+    "HMM": {
+      "dm_t": 2.157278432391504,
+      "dm_p": 0.03098397644351376
+    }
+  },
+  "qlike_by_state_count": {
+    "2": {
+      "HMM": 0.43613490367800817,
+      "HMM + stress": 0.45051443068036784
+    },
+    "3": {
+      "HMM": 0.36118283948495433,
+      "HMM + stress": 0.4742740906320721
+    },
+    "4": {
+      "HMM": 0.35324542933888375,
+      "HMM + stress": 0.4945936671066197
+    }
+  },
+  "var": {
+    "99%": {
+      "Historical, 500-day": {
+        "days": 5491.0,
+        "breaches": 91.0,
+        "expected": 54.910000000000004,
+        "breach_rate": 0.01657257330176653,
+        "kupiec_p": 7.744278141734971e-06,
+        "independence_p": 0.00012707944454978803
+      },
+      "EWMA, normal": {
+        "days": 5491.0,
+        "breaches": 124.0,
+        "expected": 54.910000000000004,
+        "breach_rate": 0.022582407576033508,
+        "kupiec_p": 8.636949766059824e-16,
+        "independence_p": 0.21821461835098224
+      },
+      "GARCH, normal": {
+        "days": 5491.0,
+        "breaches": 103.0,
+        "expected": 54.910000000000004,
+        "breach_rate": 0.018757967583318158,
+        "kupiec_p": 6.021884908385765e-09,
+        "independence_p": 0.056928119083274706
+      },
+      "HMM": {
+        "days": 5491.0,
+        "breaches": 94.0,
+        "expected": 54.910000000000004,
+        "breach_rate": 0.017118921872154434,
+        "kupiec_p": 1.482593187020606e-06,
+        "independence_p": 0.10150574646950913
+      },
+      "HMM + stress": {
+        "days": 5491.0,
+        "breaches": 128.0,
+        "expected": 54.910000000000004,
+        "breach_rate": 0.023310872336550718,
+        "kupiec_p": 2.816689335951552e-17,
+        "independence_p": 0.003484167547839691
+      }
+    },
+    "95%": {
+      "Historical, 500-day": {
+        "days": 5491.0,
+        "breaches": 300.0,
+        "expected": 274.55,
+        "breach_rate": 0.05463485703879075,
+        "kupiec_p": 0.12026884459532378,
+        "independence_p": 2.81661127845769e-07
+      },
+      "EWMA, normal": {
+        "days": 5491.0,
+        "breaches": 324.0,
+        "expected": 274.55,
+        "breach_rate": 0.05900564560189401,
+        "kupiec_p": 0.002874262152793277,
+        "independence_p": 0.34387972747507
+      },
+      "GARCH, normal": {
+        "days": 5491.0,
+        "breaches": 284.0,
+        "expected": 274.55,
+        "breach_rate": 0.05172099799672191,
+        "kupiec_p": 0.5605635629748932,
+        "independence_p": 0.6556872948565589
+      },
+      "HMM": {
+        "days": 5491.0,
+        "breaches": 331.0,
+        "expected": 274.55,
+        "breach_rate": 0.060280458932799125,
+        "kupiec_p": 0.000697030188519186,
+        "independence_p": 0.6107038258025883
+      },
+      "HMM + stress": {
+        "days": 5491.0,
+        "breaches": 305.0,
+        "expected": 274.55,
+        "breach_rate": 0.055545437989437264,
+        "kupiec_p": 0.06375496939589391,
+        "independence_p": 0.015543351506513177
+      }
+    }
+  },
+  "regimes": {
+    "HMM": {
+      "Calm": {
+        "share_of_days": 0.5162053896576839,
+        "spells": 117.0,
+        "mean_spell_days": 24.23076923076923,
+        "next_day_vol": 10.986471276579715,
+        "worst_next_day": -3.7
+      },
+      "Elevated": {
+        "share_of_days": 0.4031318281136198,
+        "spells": 159.0,
+        "mean_spell_days": 13.924528301886792,
+        "next_day_vol": 19.233177178594033,
+        "worst_next_day": -5.91
+      },
+      "Crisis": {
+        "share_of_days": 0.08066278222869629,
+        "spells": 42.0,
+        "mean_spell_days": 10.547619047619047,
+        "next_day_vol": 44.284788597538416,
+        "worst_next_day": -11.99
+      }
+    },
+    "HMM + stress": {
+      "Calm": {
+        "share_of_days": 0.49908958485069194,
+        "spells": 44.0,
+        "mean_spell_days": 62.29545454545455,
+        "next_day_vol": 11.909931879413199,
+        "worst_next_day": -3.7
+      },
+      "Elevated": {
+        "share_of_days": 0.29024034959941736,
+        "spells": 61.0,
+        "mean_spell_days": 26.131147540983605,
+        "next_day_vol": 16.045882479378708,
+        "worst_next_day": -5.91
+      },
+      "Crisis": {
+        "share_of_days": 0.21067006554989076,
+        "spells": 18.0,
+        "mean_spell_days": 64.27777777777777,
+        "next_day_vol": 32.612187979957795,
+        "worst_next_day": -11.99
+      }
+    }
+  }
+}
